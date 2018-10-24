@@ -20,8 +20,8 @@
 ## Realisation & Testing
 * Code in Versionsverwaltung tracken
 * Informationsarchitektur so aufbauen, dass Grafische Entwürfe in sinnvolle Komponenten aufgeteilt werden können
-* Komponenten mittels CMS (HTML-Templates) oder Frontend-Framework (jeweilige Framework-Sprache) semantisch aufbauen
+* Komponenten mittels CMS oder Frontend-Framework semantisch aufbauen (jeweilige Template-Sprache)
 * Informationen im CMS so aufbereiten, dass Komponenten mit Inhalt abgefüllt werden. 
-* Informationsarchitektur mittels CSS/SCSS/PostCSS an Grafische Entwürfe anpassen 
+* Informationsarchitektur mittels Styling (CSS) an grafische Entwürfe anpassen 
 * Deployment-Prozess der Server-Infrastruktur anpassen und integrieren
 

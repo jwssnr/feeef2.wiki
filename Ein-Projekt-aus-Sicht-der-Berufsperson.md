@@ -5,6 +5,7 @@
 * Unterstützung beim Abschätzen, was für Resourcen wann gebraucht werden 
 * Grafische Entwürfe mit der Grafik besprechen und die Interaktion verbessern/vorschlagen/erarbeiten
 * Grafische Entwürfe verfeinern oder erarbeiten
+* Server und Hosting mit Kunden besprechen und nötige Projektpartner organisieren
 
 ## Kosten und Management
 * Abschätzen, was für Kosten für eine Entwicklung entstehen können

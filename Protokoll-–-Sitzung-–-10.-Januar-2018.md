@@ -2,7 +2,8 @@
 * Ort: SfGZ, Zürich
 * Teilnehmende
   * Erdem Celikten
-  * Patrik Forrer
+  * Patrik Forrer – Vertreter SGD/SGV
   * Stefan Huber
   * Jürgen Wössner
-  * Jonas Schudel
+  * Jonas Schudel – Vertreter SfGZ
+

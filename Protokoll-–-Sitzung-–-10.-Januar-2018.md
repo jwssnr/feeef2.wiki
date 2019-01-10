@@ -22,3 +22,4 @@ Jonas schlägt vor, dass man nun mit Beat Kneubühler (Viscom & SIMD) eine Sitzu
 In St. Gallen gab es eine Eingabe beim Kanton, den IMD als Fachklasse zu führen. Diese Eingabe wurde abgelehnt.  
 IMD wird in Basel, Bern und St. Gallen ausgebildet.  
 Wie ist die Abgrenzung zu den Mediamatiker/innen?  
+Es gibt einen neuen Lehrberuf vom ICT «ICT Fachmann/Fachfrau».

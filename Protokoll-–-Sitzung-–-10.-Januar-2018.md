@@ -1,5 +1,5 @@
 
-* Ort & Zeit: SfGZ, Zürich – 14:30
+* Ort & Zeit: SfGZ, Zürich – 14:30 bis 16:00
 * Teilnehmende
   * Erdem Celikten
   * Patrik Forrer – Vertreter SFG St. Gallen

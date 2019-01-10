@@ -26,5 +26,5 @@ Es gibt einen neuen Lehrberuf vom ICT «ICT Fachmann/Fachfrau».
 
 
 ## ToDo
-* *Jonas* Einladung Beat Kneubühler und Interessegruppe zum Austausch
-* *Alle* Lehrplan IMD und Vorstellung Frontend-Entwickler/in abgleichen
+* **Jonas** Einladung Beat Kneubühler und Interessegruppe zum Austausch
+* **Alle** Lehrplan IMD und Vorstellung Frontend-Entwickler/in abgleichen

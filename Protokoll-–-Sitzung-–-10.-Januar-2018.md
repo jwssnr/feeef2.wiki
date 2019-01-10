@@ -19,6 +19,6 @@ Alle Beteiligten müssten sich Überschneidungen mal mit em FE anschauen.
 Umfrage für die Berufsfledanalye muss auch mit ehemaligen Lehrabgehenden geschehen.  
 Jonas kann sich vorstellen, so dass man aufgrund eines grossen Projektes die verschiedenen Berufsbilder aufteilt soll und wer was mit welchem Profil macht und welche Deinstleistungen werden eingekauft.  
 Jonas schlägt vor, dass man nun mit Beat Kneubühler (Viscom & SIMD) eine Sitzung macht und Zeithorizont und Personenbesetzung beginnt zu klären.  
-
+In St. Gallen gab es eine Eingabe beim Kanton, den IMD als Fachklasse zu führen. Diese Eingabe wurde abgelehnt.  
 
 

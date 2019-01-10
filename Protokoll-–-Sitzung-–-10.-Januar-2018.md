@@ -2,7 +2,7 @@
 * Ort & Zeit: SfGZ, Zürich – 14:30
 * Teilnehmende
   * Erdem Celikten
-  * Patrik Forrer – Vertreter SGD/SGV
+  * Patrik Forrer – Vertreter SFG St. Gallen
   * Stefan Huber
   * Jürgen Wössner
   * Jonas Schudel – Vertreter SfGZ

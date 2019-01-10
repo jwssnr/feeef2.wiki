@@ -11,9 +11,11 @@
 Kurze Vorstellung aller Sitzungsteilnehmer Jürgen gibt eine kurze Übersicht über den aktuellen Stand, was bis jetzt alles gemacht wurde. Es gibt im Moment Hansjörg Hofpeter eine ausstehende Anfrage, bis wann die Berufsfeldanalyse abgeschlossen sein müsste.  
 Vor einem Jahr gab es auch eine Podiumsdiskussion wo auch David Lüscher (Hinderling Volkart) Patrik Forrer einen Anstoss gab noch einmal deutlicher über einen EFZ nachzudenken.  
 Jonas bemerkt, dass er es bereits beachtlich findet, wie viele Leute schon vom Projekt gehört haben.  
-Jonas glaubt nicht, dass man beim IMD eine Aufteilung machen sollte und eine Frontend Developer abspalten.  $
+Jonas glaubt nicht, dass man beim IMD eine Aufteilung machen sollte und eine Frontend Developer abspalten. Aber kann man den IMD umbauen?  
 Viscom ist jetzt am überarbeiten der Polygrafen-Ausbildung.  
-
+Jürgen ist offen auch den IMD umzubauen.  
+Jonas als Präsident vom [SIMD](http://www.simd.ch/) glaubt es gibt eine gute Chance den IMD umzubauen.  
+Alle Beteiligten müssten sich Überschneidungen mal mit em FE anschauen.  
 
 
 

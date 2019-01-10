@@ -7,6 +7,8 @@ Ort & Zeit: SfGZ, Zürich – 14:30 bis 16:00
   * Jürgen Wössner
   * Jonas Schudel – Vertreter SfGZ
 
+---- 
+
 * Kurze Vorstellung aller Sitzungsteilnehmer. Jürgen gibt eine kurze Übersicht über den aktuellen Stand, was bis jetzt alles gemacht wurde. Es gibt im Moment bei Hansjörg Hofpeter eine ausstehende Anfrage, bis wann die Berufsfeldanalyse abgeschlossen sein müsste um mit dem ICT zu kooperieren betreffend Informatiker-Revision.  
 * Vor einem Jahr gab es eine Podiumsdiskussion wo auch David Lüscher (Hinderling Volkart) Patrik Forrer einen Anstoss gab noch einmal deutlicher über einen EFZ nachzudenken.  
 * Jonas bemerkt, dass er es bereits beachtlich findet, wie viele Leute schon vom Projekt gehört haben.  

@@ -1,1 +1,13 @@
--
+Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
+
+#### Teilnehmende
+* Jonas Schudel – Vertreter SfGZ
+* Patrik Forrer – Vertreter SFG St. Gallen
+* Stefan Huber
+* Erdem Celikten
+* Jürgen Wössner
+* Beat Kneubühler
+
+---- 
+
+* Jonas leitet ein: Die Romandy hat einen starken Fokus auf Video. Deutschschweiz eher weniger

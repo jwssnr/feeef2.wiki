@@ -11,5 +11,9 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 ---- 
 
 * Jonas leitet ein: Die Romandy hat einen starken Fokus auf Video. Deutschschweiz eher weniger.
-* Beat → Bereichsleiter Berufsbildung bei Viscom & SIMD Geschäftsführer. Legt dar, dass die Branche nicht immer Schritt halten kann mit Veränderungen. Zusätzlich hatten beim «Interactive Media Designer EFZ» auch Wiederstände beim ICT und SGD vernommen. Auch andere Ideen (Grundjahr) hatten es schwer.
+* Beat → Bereichsleiter Berufsbildung bei Viscom & SIMD Geschäftsführer. Legt dar, dass die Branche nicht immer Schritt halten kann mit Veränderungen. Zusätzlich hatten beim «Interactive Media Designer EFZ» auch Wiederstände beim ICT und SGD vernommen. Auch andere Ideen (Grundjahr) hatten es schwer. Hat die Idee der Berufsprüfung allenfalls zu Prüfen, da die Bewilligung viel einfacher ist.
+
+
+Berufsprüfung >>> 1200 Lektionen in zwei Jahren
+Triplex Orientierung nicht modul =
 

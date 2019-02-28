@@ -22,3 +22,4 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 * Beat schlägt vor im Zusammenhang mit der Überprüfung des IMD eine Bedürfnisabklärung zu machen 
 * Gewerksschaft wäre bei einer solchen Reform auch mit dabei.
 * Büro für Bildungsfragen (privat) wird die Erstellung des Berufsbildes pädagogisch begleiten.
+* Beat wird nun ein Budget beantragen und mit dem Büro für Bildungsfragen klären welche Fragen von Interesse sein könnte.

@@ -6,7 +6,7 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 * Stefan Huber
 * Erdem Celikten
 * Jürgen Wössner
-* Beat Kneubühler
+* Beat Kneubühler – Vertreter Viscom & SIMD
 
 ---- 
 

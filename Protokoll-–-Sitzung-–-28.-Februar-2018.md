@@ -18,4 +18,4 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 * Patrik sagt, dass es in der Abschlussprüfung im IMD durch die betriebliche Prüfung viel Flexibilität im Abschluss gibt. 
 * Jürgen meint, dass die Verordnung vom SBFI ok ist, aber der Bildungslehrplan nicht.
 * Erdem erzählt, dass der Wirtschaftsinformatiker auch von Informatik und KV gespeist wird. So ähnlich könnte es für die Frontend-Developer sein. Diese kommen aus dann aus dem IMD und der Informatik.
-
+* Es findet eine breite Diskussion statt wie die Orientierung eines künftigen IMD sein könnte.

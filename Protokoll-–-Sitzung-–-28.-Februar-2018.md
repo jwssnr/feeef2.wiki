@@ -10,4 +10,5 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 
 ---- 
 
-* Jonas leitet ein: Die Romandy hat einen starken Fokus auf Video. Deutschschweiz eher weniger
+* Jonas leitet ein: Die Romandy hat einen starken Fokus auf Video. Deutschschweiz eher weniger.
+* Beat → Bereichsleiter Berufsbildung bei Viscom & SIMD Geschäftsführer

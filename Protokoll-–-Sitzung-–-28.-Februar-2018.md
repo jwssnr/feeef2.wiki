@@ -17,5 +17,5 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 * Stefan äussert sich sehr kritisch gegenüber der Berufsprüfung, da er nicht glaubt, dass die Personen aus der grafischen Branche später in einem Frontend-Job sich etablieren können. 
 * Patrik sagt, dass es in der Abschlussprüfung im IMD durch die betriebliche Prüfung viel Flexibilität im Abschluss gibt. 
 * Jürgen meint, dass die Verordnung vom SBFI ok ist, aber der Bildungslehrplan nicht.
-
+* Erdem erzählt, dass der Wirtschaftsinformatiker auch von Informatik und KV gespeist wird. So ähnlich könnte es für die Frontend-Developer sein. Diese kommen aus dann aus dem IMD und der Informatik.
 

@@ -21,3 +21,4 @@ Ort & Zeit: SfGZ, Zürich – 15:00 bis ?:?
 * Es findet eine breite Diskussion statt wie die Orientierung eines künftigen IMD sein könnte.
 * Beat schlägt vor im Zusammenhang mit der Überprüfung des IMD eine Bedürfnisabklärung zu machen 
 * Gewerksschaft wäre bei einer solchen Reform auch mit dabei.
+* Büro für Bildungsfragen (privat) wird die Erstellung des Berufsbildes pädagogisch begleiten.
